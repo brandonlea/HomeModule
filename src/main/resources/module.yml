@@ -1,0 +1,6 @@
+name: ${project.name}
+main: dev.sha256.homeModule.HomeModule
+version: ${project.version}
+core-version: ${core.version}
+description: Player homes with a menu, limits and teleport delays
+author: sha256

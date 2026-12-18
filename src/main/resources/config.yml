@@ -1,0 +1,46 @@
+homes:
+  default-limit: 1
+  default-name: home
+  disabled-worlds: []
+
+teleport:
+  delay: 3
+  cancel-on-move: true
+  cancel-on-damage: true
+  sound: entity.enderman.teleport
+
+menu:
+  title: "&8Your homes"
+  rows: 4
+  default-icon: RED_BED
+  name: "&a{home}"
+  lore:
+    - "&7World: &f{world}"
+    - "&7Location: &f{x}, {y}, {z}"
+    - ""
+    - "&aLeft-click &7to teleport"
+    - "&cShift-right-click &7to delete"
+  info-name: "&eHomes"
+  info-lore:
+    - "&7Using &f{count} &7of &f{limit}"
+  delete-title: "&8Delete {home}?"
+  unlimited: "unlimited"
+
+messages:
+  prefix: "&8[&dHomes&8] "
+  teleporting: "&7Teleporting to &d{home} &7in &d{seconds} &7seconds. Don't move!"
+  teleported: "&aWelcome to &d{home}&a."
+  teleport-failed: "&cYou couldn't be teleported to &e{home}&c."
+  cancelled-move: "&cTeleport cancelled because you moved."
+  cancelled-damage: "&cTeleport cancelled because you took damage."
+  unknown-home: "&cYou don't have a home called &e{home}&c."
+  no-homes: "&7You don't have any homes yet. Use &d/sethome &7to set one."
+  world-missing: "&cThe world for &e{home} &cisn't loaded."
+  world-disabled: "&cYou can't set homes in this world."
+  limit-reached: "&cYou've used all &e{limit} &cof your homes. Delete one first with &e/delhome&c."
+  home-set: "&aSet home &d{home}&a. &7({count}/{limit})"
+  home-moved: "&aMoved home &d{home} &ato where you're standing."
+  home-deleted: "&aDeleted home &d{home}&a."
+  icon-set: "&aSet the icon for &d{home}&a."
+  icon-no-item: "&cHold the item you want as the icon."
+  invalid-name: "&cHome names can only use letters, numbers, - and _, up to 32 characters."
